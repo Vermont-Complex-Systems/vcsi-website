@@ -18,6 +18,8 @@ const staticRoutes = [
 	'/education/phd',
 	'/education/undergraduate',
 	'/engage/jobs',
+	'/engage/jobs/aim',
+	'/engage/jobs/iphd',
 	'/events',
 	'/events/cnww',
 	'/explore',
